@@ -8,7 +8,16 @@
 .beta-button {
   cursor: pointer;
   color: #ffffff;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
   background-color: #4d5ae5;
+}
+
+.beta-button:hover,
+.beta-button:focus {
+  color: #404bbf;
 }
 
 .beta {

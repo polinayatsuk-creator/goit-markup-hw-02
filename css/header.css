@@ -5,7 +5,7 @@
   font-size: 18px;
   line-height: 1.3;
   color: #2e2f42;
-  letter-spacing: 1px;
+  letter-spacing: 0.03em;
 }
 
 .post-accent {
@@ -14,7 +14,7 @@
 
 .post-logo:hover,
 .post-logo:focus {
-  color: #4d5ae5;
+  color: #404bbf;
 }
 
 .post-navigation {
@@ -24,7 +24,7 @@
 
 .post-navigation:hover,
 .post-navigation:focus {
-  color: #4d5ae5;
+  color: #404bbf;
 }
 
 .post-contacts {
